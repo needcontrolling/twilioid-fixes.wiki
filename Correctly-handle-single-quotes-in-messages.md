@@ -1,7 +1,4 @@
-In Chrome console:
-
-```
-$(document).off('click', ".sms_view");
+```$(document).off('click', ".sms_view");
 $(document).on('click', ".sms_view", function(){
 
 				$(this).button('loading');
@@ -28,5 +25,4 @@ $(document).on('click', ".sms_view", function(){
                        
                   });
 
-		   });
-```
+		   });```
