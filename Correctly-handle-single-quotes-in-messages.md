@@ -1,7 +1,6 @@
 In Chrome console:
 
-`
-
+```
 $(document).off('click', ".sms_view");
 $(document).on('click', ".sms_view", function(){
 
@@ -30,4 +29,4 @@ $(document).on('click', ".sms_view", function(){
                   });
 
 		   });
-`
+```
