@@ -26,4 +26,5 @@ $(document).on('click', ".sms_view", function(){
                        
                   });
 
-		   });```
+		   });
+```
